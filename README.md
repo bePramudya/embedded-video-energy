@@ -46,4 +46,4 @@ for crf in 17 28; do ffmpeg -i tiny-faces.mp4 -an -vf scale=600:600 -c:v libx264
 
 ## Credits and license
 
-`measure.mjs` is adapted from the [script by Kalliola and Vepsäläinen](https://github.com/bebraw/green-computing-result-parser), whose [paper](https://doi.org/10.1145/3836737) states that the toolkit can be freely used.
+`measure.mjs` is adapted from the [script by Kalliola and Vepsäläinen](https://github.com/bebraw/green-computing-result-parser) in [paper](https://doi.org/10.1145/3836737)
