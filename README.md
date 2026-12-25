@@ -10,7 +10,7 @@ In PowerShell, from the `scripts` folder:
 
 ```powershell
 . .\setup.ps1
-1..10 | ForEach-Object { Invoke-Block "r$_" "fresults" }
+1..10 | ForEach-Object { Invoke-Block "r$_" "results" }
 .\process.ps1
 ```
 
